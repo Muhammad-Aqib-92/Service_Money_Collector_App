@@ -1,0 +1,15 @@
+{
+  "name": "MoneyCollectorApp",
+  "short_name": "MoneyApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A73E8",
+  "theme_color": "#1A73E8",
+  "icons": [
+    {
+      "src": "https://fonts.gstatic.com/s/i/materialicons/savings/v11/24px.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
